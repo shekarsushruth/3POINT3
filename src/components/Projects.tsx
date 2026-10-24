@@ -5,10 +5,10 @@ import { Link } from 'react-router-dom';
 
 export const PROJECTS = [
   {
-    id: 10,
-    title: 'MILTE RAHENGE - MUSIC VIDEO',
-    youtubeId: 't3Mmkzx4iKs',
-    posterUrl: 'https://img.youtube.com/vi/t3Mmkzx4iKs/maxresdefault.jpg',
+    id: 11,
+    title: 'KALABURAGI SPORTS HABBA - EVENT FILM',
+    youtubeId: 'jR62U3T1VTM',
+    posterUrl: 'https://img.youtube.com/vi/jR62U3T1VTM/maxresdefault.jpg',
     isVertical: false
   },
   {
@@ -16,6 +16,27 @@ export const PROJECTS = [
     title: 'WHATSAPP SUMMIT',
     youtubeId: 'KWtdolTO02M',
     posterUrl: 'https://img.youtube.com/vi/KWtdolTO02M/maxresdefault.jpg',
+    isVertical: false
+  },
+  {
+    id: 10,
+    title: 'A production of 3point3 Studios - Milte Rahenge | Music Video',
+    youtubeId: 't3Mmkzx4iKs',
+    posterUrl: 'https://img.youtube.com/vi/t3Mmkzx4iKs/maxresdefault.jpg',
+    isVertical: false
+  },
+  {
+    id: 12,
+    title: 'KALABURAGI SPORTS HABBA - HIGHLIGHT REEL 1',
+    youtubeId: 'yVPCovPqXvY',
+    posterUrl: 'https://img.youtube.com/vi/yVPCovPqXvY/maxresdefault.jpg',
+    isVertical: false
+  },
+  {
+    id: 13,
+    title: 'KALABURAGI SPORTS HABBA - HIGHLIGHT REEL 2',
+    youtubeId: 'njwZNgkwwLE',
+    posterUrl: 'https://img.youtube.com/vi/njwZNgkwwLE/maxresdefault.jpg',
     isVertical: false
   },
   {

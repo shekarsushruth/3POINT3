@@ -5,6 +5,13 @@ import { Link } from 'react-router-dom';
 
 export const PROJECTS = [
   {
+    id: 14,
+    title: 'G4C EVENT HIGHLIGHT FILM',
+    youtubeId: 'gKwcvk33ToA',
+    posterUrl: 'https://img.youtube.com/vi/gKwcvk33ToA/maxresdefault.jpg',
+    isVertical: false
+  },
+  {
     id: 11,
     title: 'KALABURAGI SPORTS HABBA - EVENT FILM',
     youtubeId: 'jR62U3T1VTM',
